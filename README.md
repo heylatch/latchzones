@@ -1,6 +1,6 @@
-# latchZones
-
 ![latchZones](docs/cover.jpg)
+
+# latchZones
 
 Named zones for Arcane MP servers. Draw polygons, boxes, cylinders and spheres in the game, then let your scripts
 ask "is this player inside?" or react when someone walks in or out.

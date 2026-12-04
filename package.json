@@ -1,0 +1,70 @@
+{
+  "name": "latchZones",
+  "version": "1.0.0",
+  "description": "Named polygon, box, cylinder and sphere zones for Arcane MP: an in-game editor, enter and exit events, and a server API to query them.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heylatch/latchzones"
+  },
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.server.json && tsc -p tsconfig.client.json && tsc -p tsconfig.web.json && tsc -p tsconfig.test.json",
+    "test": "node build.mjs test",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@hogwartsmp/types": "1.16.3",
+    "@types/node": "^22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.25.12",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "5.9.3"
+  },
+  "mafiahub": {
+    "serverScripts": [
+      "dist/server.js"
+    ],
+    "clientScripts": [
+      "dist/client.js"
+    ],
+    "files": [
+      "dist/client.js",
+      "web/index.html",
+      "web/app.js",
+      "web/style.css",
+      "web/fonts/geist.woff2",
+      "web/fonts/geist-mono.woff2",
+      "web/fonts/OFL.txt"
+    ],
+    "exports": [
+      "define",
+      "remove",
+      "get",
+      "list",
+      "contains",
+      "zonesAt",
+      "playersIn",
+      "setEditor",
+      "isEditor"
+    ],
+    "errorBehavior": "continue"
+  },
+  "latch": {
+    "ecosystem": "mafiahub",
+    "category": "world",
+    "ignore": [
+      "config.json",
+      "data/**",
+      "node_modules/**",
+      "package-lock.json",
+      "tsconfig*.json",
+      ".test/**",
+      "web-src/**"
+    ],
+    "obfuscateClient": false
+  }
+}

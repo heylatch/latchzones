@@ -1,5 +1,7 @@
 # latchZones
 
+![latchZones](docs/cover.jpg)
+
 Named zones for Arcane MP servers. Draw polygons, boxes, cylinders and spheres in the game, then let your scripts
 ask "is this player inside?" or react when someone walks in or out.
 
@@ -11,6 +13,12 @@ ask "is this player inside?" or react when someone walks in or out.
 - **A small server API** to define, remove, list and query zones from other resources.
 - **No database.** Zones are saved to `data/zones.json` with atomic writes.
 - **Safe by default.** Nobody can edit until you allow them, by account or from the server console.
+
+## Screenshots
+
+![Editing a zone: the outline in the world and the details panel](docs/editor.jpg)
+
+![Drawing a new zone corner by corner](docs/drawing.jpg)
 
 ## Installation
 

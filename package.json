@@ -1,6 +1,6 @@
 {
   "name": "latchZones",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "description": "Named polygon, box, cylinder and sphere zones for Arcane MP: an in-game editor, enter and exit events, and a server API to query them.",
   "license": "MIT",
   "repository": {
@@ -65,6 +65,6 @@
       ".test/**",
       "web-src/**"
     ],
-    "obfuscateClient": false
+    "openSource": true
   }
 }

@@ -26,7 +26,7 @@ Get it one of two ways:
 
 - **From Latch.** Add it for free at https://heylatch.app/explore/latch/latchzones, then download it from your
   Library or install it with `npx -y @heylatch/cli@latest pull latchzones --to <server>/resources`. Running
-  `pull` again later installs new versions. It runs with your Latch server key, which is free.
+  `pull` again later installs new versions. The files are the same as here, and no license key is needed.
 - **From this repository.** Download the code as a zip (or clone it) into your server's `resources` folder as
   `latchZones`. The built files are included, so there's nothing to build.
 
